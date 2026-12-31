@@ -30,7 +30,7 @@ button:active{transform:scale(.97)}
 .music{margin:22px auto;padding:18px;max-width:420px;width:100%;border:1px solid #ffffff35;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px)}
 .music p{margin:5px 0 12px;color:#e8eaff}
 footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
-.heart{position:fixed;bottom:-30px;color:#ff9ac5;animation:float 7s linear forwards;pointer-events:none}
+.heart{position:fixed;bottom:-30px;color:#ff9ac5;animation:float 7s linear forwards;pointer-events:none}\n.burst-heart{position:fixed;z-index:5;color:#ff8fbd;pointer-events:none;text-shadow:0 0 12px #ff4f9a;animation:heartBurst 1.1s ease-out forwards}\n@keyframes heartBurst{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.25)}}
 @keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
 </style>
 </head>
@@ -72,6 +72,20 @@ document.getElementById('envelope').addEventListener('click',()=>{
 });
 document.getElementById('gift').addEventListener('click',()=>{
  document.getElementById('love').classList.toggle('show');
+ // A little heart-burst when the gift opens
+ const gift=document.getElementById('gift');
+ const rect=gift.getBoundingClientRect();
+ const cx=rect.left+rect.width/2, cy=rect.top+rect.height/2;
+ for(let i=0;i<28;i++){
+  const h=document.createElement('span');
+  h.className='burst-heart';h.textContent='♥';
+  h.style.left=cx+'px';h.style.top=cy+'px';
+  h.style.setProperty('--dx',(Math.cos(i/28*Math.PI*2)*(65+Math.random()*95))+'px');
+  h.style.setProperty('--dy',(Math.sin(i/28*Math.PI*2)*(65+Math.random()*95))+'px');
+  h.style.fontSize=(14+Math.random()*18)+'px';
+  document.body.appendChild(h);
+  setTimeout(()=>h.remove(),1100);
+ }
 });
 function heart(){
  const h=document.createElement('span');h.className='heart';h.textContent='♥';
