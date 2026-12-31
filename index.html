@@ -2,83 +2,107 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>For Nouhaila ✨</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;overflow-x:hidden;font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at 50% 20%,#26376d 0%,#111735 48%,#070b1b 100%);text-align:center}
+:root{color-scheme:dark}
+body{margin:0;min-height:100vh;overflow-x:hidden;font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at 50% 15%,#25366c 0%,#101a3b 42%,#070b1b 100%);text-align:center}
 #sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
-.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.8;animation:twinkle 2s infinite alternate}
-@keyframes twinkle{to{opacity:.2;transform:scale(.5)}}
-.moon{position:fixed;top:9%;right:12%;width:75px;height:75px;border-radius:50%;background:#fff4cf;box-shadow:0 0 35px #fff0b0;opacity:.9}
-.hill{position:fixed;bottom:-100px;width:120%;height:210px;left:-10%;border-radius:50% 50% 0 0;background:#101b35}
-.hill.two{bottom:-145px;left:25%;background:#182344}
-main{position:relative;z-index:2;max-width:650px;margin:auto;padding:55px 20px 70px}
-h1{font-size:clamp(32px,8vw,54px);margin:10px 0;color:#ffe9b4;text-shadow:0 0 18px #ffb9d7}
-.subtitle{font-size:18px;color:#e8e8ff}
-.envelope{margin:48px auto 24px;width:190px;height:125px;position:relative;background:#f5c7d8;border-radius:5px;cursor:pointer;box-shadow:0 10px 35px #0007}
-.envelope:before{content:"";position:absolute;inset:0;background:#eaa9c3;clip-path:polygon(0 0,50% 58%,100% 0)}
-.envelope:after{content:"";position:absolute;inset:0;background:#ffd8e5;clip-path:polygon(0 100%,50% 45%,100% 100%)}
-.envelope span{position:absolute;z-index:2;top:43%;left:0;right:0;color:#8d4166;font-size:15px}
-.letter{display:none;background:#fff8f0;color:#65465a;padding:25px 22px;border-radius:12px;line-height:1.8;box-shadow:0 10px 35px #0005;margin:20px auto;max-width:480px}
-.letter.show{display:block;animation:appear .7s ease}
+.star{position:absolute;width:2px;height:2px;border-radius:50%;background:#fff;opacity:.75;animation:twinkle 2.5s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.6)}}
+.moon{position:fixed;right:12%;top:8%;width:75px;height:75px;border-radius:50%;background:#fff3c4;box-shadow:0 0 45px #fff1bd;opacity:.9}
+.hills{position:fixed;bottom:-50px;left:-10%;width:120%;height:180px;background:#080f25;border-radius:50% 50% 0 0/35% 35% 0 0}
+main{position:relative;z-index:1;min-height:100vh;padding:12vh 18px 70px;display:flex;flex-direction:column;align-items:center}
+h1{font-size:clamp(2rem,7vw,3.6rem);margin:12px 0;color:#ffe6a8;text-shadow:0 0 20px #f6c76b}
+.subtitle{font-size:1.1rem;color:#e0e5ff}
+.envelope{margin:35px auto 15px;width:170px;height:110px;position:relative;background:#e9b96d;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);cursor:pointer;filter:drop-shadow(0 8px 18px #0008)}
+.envelope:before{content:"";position:absolute;inset:0;background:#ffd995;clip-path:polygon(0 0,50% 58%,100% 0)}
+.envelope:after{content:"";position:absolute;inset:0;background:#d99c4c;clip-path:polygon(0 100%,50% 48%,100% 100%)}
+.note{display:none;max-width:570px;padding:25px 22px;margin:10px auto;background:#fff8e8;color:#49351f;border-radius:12px;box-shadow:0 12px 35px #0008;line-height:1.8;font-size:1.08rem}
+.note.show{display:block;animation:appear .8s ease}
 @keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
-button{border:0;border-radius:30px;padding:13px 24px;margin:9px;background:linear-gradient(135deg,#ff9fbe,#ffd5a4);color:#49283c;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 5px 18px #0004}
-button:disabled{opacity:.6;cursor:wait}
-.gift{font-size:58px;cursor:pointer;margin:18px auto;transition:transform .3s}
-.gift:hover{transform:scale(1.12)}
-.reveal{display:none;color:#ffe5ef;font-size:clamp(27px,7vw,43px);font-weight:bold;text-shadow:0 0 18px #ff70ae;margin:15px 0}
-.reveal.show{display:block;animation:appear .8s ease}
-.music{margin:30px auto 0;padding:20px;background:#ffffff12;border:1px solid #ffffff2a;border-radius:18px;max-width:460px}
-.music h2{color:#ffe9b4;margin-top:0}
-.music p{color:#e3e4ff}
-#player{width:100%;max-width:360px;height:203px;border:0;border-radius:12px}
-#musicStatus{font-size:13px;color:#ddd;margin-top:8px}
-.heart{position:fixed;bottom:-30px;color:#ff9ec4;animation:float 7s linear forwards;pointer-events:none;z-index:4}
+button{border:0;border-radius:30px;padding:12px 22px;margin:9px;background:#f5cb83;color:#281c18;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 5px 18px #0005}
+button:active{transform:scale(.97)}
+.gift{font-size:62px;cursor:pointer;margin:20px;filter:drop-shadow(0 0 15px #ffb7d4)}
+.love{display:none;font-size:clamp(2rem,8vw,4rem);font-weight:bold;color:#ffb7d4;text-shadow:0 0 22px #ff4f9a;margin:20px 0}
+.love.show{display:block;animation:appear 1s ease}
+.music{margin:22px auto;padding:18px;max-width:420px;width:100%;border:1px solid #ffffff35;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px)}
+.music p{margin:5px 0 12px;color:#e8eaff}
+footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
+.heart{position:fixed;bottom:-30px;color:#ff9ac5;animation:float 7s linear forwards;pointer-events:none}
 @keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
-footer{color:#bfc4e7;font-size:13px;margin-top:35px}
 </style>
 </head>
 <body>
-<div id="sky"></div><div class="moon"></div><div class="hill"></div><div class="hill two"></div>
+<div id="sky"></div><div class="moon"></div><div class="hills"></div>
 <main>
-<h1>Happy New Year, Nouhaila ✨</h1>
-<p class="subtitle">A little surprise made just for you 💗</p>
-<div class="envelope" id="envelope" role="button" tabindex="0"><span>Open my letter 💌</span></div>
-<div class="letter" id="letter">
+<h1>For Nouhaila ✨</h1>
+<p class="subtitle">A little surprise for the new year</p>
+<div class="envelope" id="envelope" role="button" aria-label="Open the letter"></div>
+<p>Tap the envelope to open your letter 💌</p>
+<section class="note" id="note">
 <p>Dear Nouhaila,</p>
-<p>May this new year bring you happiness, beautiful moments, and everything your heart wishes for. You deserve all the lovely things in life.</p>
-<p>Thank you for being someone special. I hope your year is as wonderful as you are. 💖</p>
-<p>With love ✨</p>
-</div>
-<button id="letterBtn">Open the letter</button>
-<div class="gift" id="gift" title="Open your gift">🎁</div>
-<p style="color:#f4ddea">Tap the gift for a surprise</p>
-<div class="reveal" id="reveal">I LOVE YOU NOUHAILA ❤️</div>
-<section class="music">
-<h2>Our song 🎶</h2>
-<p>Chica Buena — Ohl Boga</p>
-<iframe id="player" src="https://www.youtube-nocookie.com/embed/LdyZsZCiWt4?enablejsapi=1&playsinline=1&rel=0" title="Chica Buena - Ohl Boga" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
-<div><button id="playBtn" disabled>Loading music…</button></div>
-<div id="musicStatus">Press play when the video is ready.</div>
+<p>I hope this new year brings you happiness, beautiful moments, and everything your heart wishes for. You deserve all the good things in life.</p>
+<p>May every day bring you a reason to smile. ✨</p>
+<p>With love ❤️</p>
 </section>
-<footer>Made with love for Nouhaila ✨</footer>
+<div class="gift" id="gift" role="button" aria-label="Open the gift">🎁</div>
+<p>Tap the gift for one more surprise</p>
+<div class="love" id="love">I LOVE YOU NOUHAILA ❤️</div>
+<div class="music">
+<h2>🎵 A song for you</h2>
+<p>Chica Buena — Ohl Boga</p>
+<div id="player"></div>
+<button id="playBtn" disabled>Loading music…</button>
+<button id="pauseBtn" disabled>Pause</button>
+<p id="musicStatus" aria-live="polite">The music is readying…</p>
+</div>
+<footer>Made with care ✨</footer>
 </main>
 <script>
 const sky=document.getElementById('sky');
-for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';sky.appendChild(s)}
-function openLetter(){document.getElementById('letter').classList.add('show');document.getElementById('envelope').style.display='none';document.getElementById('letterBtn').style.display='none'}
-document.getElementById('envelope').addEventListener('click',openLetter);
-document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
-document.getElementById('letterBtn').addEventListener('click',openLetter);
-document.getElementById('gift').addEventListener('click',()=>{document.getElementById('reveal').classList.add('show');document.getElementById('gift').textContent='💝';for(let i=0;i<18;i++){setTimeout(()=>{const h=document.createElement('div');h.className='heart';h.textContent='❤';h.style.left=Math.random()*100+'%';h.style.fontSize=(15+Math.random()*22)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),7000)},i*100)}});
-let player=null,ready=false,playing=false;
-const playBtn=document.getElementById('playBtn'),status=document.getElementById('musicStatus');
-function loadYouTubeAPI(){if(window.YT&&window.YT.Player){createPlayer();return}const tag=document.createElement('script');tag.src='https://www.youtube.com/iframe_api';document.head.appendChild(tag)}
-window.onYouTubeIframeAPIReady=function(){createPlayer()};
-function createPlayer(){if(player)return;player=new YT.Player('player',{events:{onReady:()=>{ready=true;playBtn.disabled=false;playBtn.textContent='▶ Play music';status.textContent='Music is ready.'},onStateChange:e=>{if(e.data===YT.PlayerState.PLAYING){playing=true;playBtn.textContent='Ⅱ Pause music'}else if(e.data===YT.PlayerState.PAUSED||e.data===YT.PlayerState.ENDED){playing=false;playBtn.textContent='▶ Play music'}}}})}
-playBtn.addEventListener('click',()=>{if(!ready||!player)return;if(playing){player.pauseVideo();status.textContent='Music paused.'}else{player.playVideo();status.textContent='Enjoy the song 💗'}});
-loadYouTubeAPI();
+for(let i=0;i<100;i++){
+ const s=document.createElement('i');s.className='star';
+ s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
+ s.style.animationDelay=Math.random()*3+'s';sky.appendChild(s);
+}
+document.getElementById('envelope').addEventListener('click',()=>{
+ document.getElementById('note').classList.toggle('show');
+});
+document.getElementById('gift').addEventListener('click',()=>{
+ document.getElementById('love').classList.toggle('show');
+});
+function heart(){
+ const h=document.createElement('span');h.className='heart';h.textContent='♥';
+ h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*22)+'px';
+ document.body.appendChild(h);setTimeout(()=>h.remove(),7000);
+}
+setInterval(heart,900);
+
+// YouTube player: playback starts only after the visitor presses Play.
+let player=null,ready=false;
+const playBtn=document.getElementById('playBtn');
+const pauseBtn=document.getElementById('pauseBtn');
+const status=document.getElementById('musicStatus');
+function onYouTubeIframeAPIReady(){
+ player=new YT.Player('player',{
+  height:'0',width:'0',videoId:'LdyZsZCiWt4',
+  playerVars:{playsinline:1,rel:0},
+  events:{
+   onReady:()=>{ready=true;playBtn.disabled=false;pauseBtn.disabled=false;playBtn.textContent='▶ Play';status.textContent='Press Play to listen.';},
+   onStateChange:e=>{
+    if(e.data===YT.PlayerState.PLAYING){playBtn.textContent='▶ Playing';status.textContent='Now playing: Chica Buena';}
+    if(e.data===YT.PlayerState.PAUSED){playBtn.textContent='▶ Play';status.textContent='Music paused.';}
+    if(e.data===YT.PlayerState.ENDED){playBtn.textContent='▶ Play';status.textContent='Song finished.';}
+   },
+   onError:()=>{status.textContent='This video cannot be played right now. Try opening it on YouTube.';}
+  }
+ });
+}
+playBtn.addEventListener('click',()=>{if(ready)player.playVideo();});
+pauseBtn.addEventListener('click',()=>{if(ready)player.pauseVideo();});
+const api=document.createElement('script');api.src='https://www.youtube.com/iframe_api';document.head.appendChild(api);
 </script>
 </body>
 </html>
