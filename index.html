@@ -1,44 +1,85 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#08091b">
 <title>For Nouhaila ✨</title>
 <style>
-*{box-sizing:border-box}html{min-height:100%;background:#08091b}body{margin:0;min-height:100vh;display:grid;place-items:center;overflow-x:hidden;overflow-y:auto;color:#fff;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 78%,#51245f 0,#211638 34%,#0b1028 70%,#050611 100%);isolation:isolate}
-#sky{position:fixed;inset:0;z-index:-4;pointer-events:none;background-image:radial-gradient(2px 2px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 78% 22%,#fff 98%,transparent),radial-gradient(2px 2px at 45% 67%,#d9c7ff 98%,transparent),radial-gradient(1px 1px at 88% 79%,#fff 98%,transparent),radial-gradient(1px 1px at 22% 84%,#fff 98%,transparent),radial-gradient(1px 1px at 65% 9%,#fff 98%,transparent);background-size:220px 180px;animation:tw 5s ease-in-out infinite alternate}
-@keyframes tw{to{opacity:.48;transform:scale(1.035)}}
-.moon{position:fixed;z-index:-3;top:7vh;right:12vw;width:clamp(75px,13vw,145px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffef2,#f7e7c9 48%,#d8c6f1 76%);box-shadow:0 0 28px #f6e6ff99,0 0 90px #c5a5ff55;animation:moonGlow 5s ease-in-out infinite alternate}
-@keyframes moonGlow{to{box-shadow:0 0 42px #f6e6ffcc,0 0 125px #c5a5ff77}}
-.horizon{position:fixed;z-index:-2;bottom:-5vh;left:-10vw;width:120vw;height:34vh;background:linear-gradient(160deg,#21152f,#100f25 65%);border-radius:50% 50% 0 0/18% 18% 0 0;box-shadow:0 -15px 55px #9b5eb533}
-.hill{position:fixed;z-index:-1;bottom:-15vh;left:-15vw;width:130vw;height:30vh;background:#090b1b;border-radius:50% 50% 0 0/25% 25% 0 0;transform:rotate(-4deg)}
-.couple{position:fixed;z-index:-1;bottom:8vh;left:50%;width:min(330px,70vw);height:185px;transform:translateX(-50%);filter:drop-shadow(0 0 22px #d39cff44);pointer-events:none;opacity:.9}
-.couple svg{width:100%;height:100%;overflow:visible}
-main{position:relative;width:min(92vw,540px);text-align:center;padding:34px 22px 48px;margin:24px 0}.glow{position:absolute;inset:5% -10%;background:radial-gradient(ellipse,#a65bdb30,transparent 65%);filter:blur(20px);z-index:-1}
-h1{font-size:clamp(2rem,8vw,3.4rem);font-weight:normal;margin:8px 0 18px;text-shadow:0 0 22px #d89cff}.sub{color:#e0d0f3;letter-spacing:2px;font:12px Arial;text-transform:uppercase}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;overflow-x:hidden;color:white;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 80%,#51245f,#211638 40%,#0b1028 75%,#050611)}
+#sky{position:fixed;inset:0;pointer-events:none;z-index:-3;background-image:radial-gradient(2px 2px at 12% 18%,white 98%,transparent),radial-gradient(1px 1px at 78% 22%,white 98%,transparent),radial-gradient(2px 2px at 45% 67%,#d9c7ff 98%,transparent),radial-gradient(1px 1px at 88% 79%,white 98%,transparent);background-size:220px 180px;animation:tw 5s infinite alternate}
+@keyframes tw{to{opacity:.4;transform:scale(1.03)}}
+.moon{position:fixed;top:7vh;right:12vw;width:clamp(75px,13vw,145px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffef2,#f7e7c9 48%,#d8c6f1 76%);box-shadow:0 0 35px #f6e6ff99,0 0 100px #c5a5ff55}
+.horizon{position:fixed;bottom:-5vh;left:-10vw;width:120vw;height:34vh;background:linear-gradient(160deg,#21152f,#100f25);border-radius:50% 50% 0 0}
+.hill{position:fixed;bottom:-15vh;left:-15vw;width:130vw;height:30vh;background:#090b1b;border-radius:50% 50% 0 0;transform:rotate(-4deg)}
+main{position:relative;width:min(92vw,540px);text-align:center;padding:35px 22px 55px;margin:20px 0}
+.glow{position:absolute;inset:5% -10%;background:radial-gradient(ellipse,#a65bdb30,transparent 65%);filter:blur(20px);z-index:-1}
+h1{font-size:clamp(2rem,8vw,3.4rem);font-weight:normal;margin:10px 0 18px;text-shadow:0 0 22px #d89cff}
+.sub{color:#e0d0f3;letter-spacing:2px;font:12px Arial;text-transform:uppercase}
 .envelope{margin:35px auto 15px;width:min(78vw,330px);height:205px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 30px #0009);perspective:700px}
-.env{position:absolute;inset:0;background:#a77ac7;border-radius:8px;overflow:hidden}.env:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#704b96 50%),linear-gradient(215deg,transparent 49%,#8b61ac 50%);clip-path:polygon(0 0,100% 0,100% 100%,0 100%)}
-.flap{position:absolute;top:0;left:0;width:100%;height:58%;background:#c7a5dc;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}.seal{position:absolute;z-index:4;left:calc(50% - 22px);top:43%;width:44px;height:44px;border-radius:50%;background:#f0d7ff;color:#693c88;display:grid;place-items:center;font-size:22px}
-.envelope.open .flap{transform:rotateX(180deg)}.letter{display:none;background:#fff8ff;color:#4a3159;border:1px solid #ead8fa;border-radius:12px;padding:25px 22px;margin:12px auto;line-height:1.7;box-shadow:0 10px 40px #0008;animation:rise .8s ease}.envelope.open+.letter{display:block}@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-button{border:1px solid #d9b7f0;background:#ffffff12;color:white;padding:12px 22px;border-radius:30px;font-size:15px;cursor:pointer;margin-top:16px;transition:.25s}button:hover{background:#ffffff28;transform:translateY(-2px)}.gift{display:none;margin:24px auto 4px;color:#f4d9ff;perspective:700px}.giftBox{position:relative;width:112px;height:82px;margin:25px auto 18px;transform:translateY(12px) scale(.8);opacity:0;transition:transform .7s cubic-bezier(.2,.8,.2,1),opacity .5s}.gift.revealed .giftBox{transform:translateY(0) scale(1);opacity:1}.boxBase{position:absolute;bottom:0;left:8px;width:96px;height:62px;border-radius:5px 5px 9px 9px;background:linear-gradient(100deg,#a64d9d,#e6a4d6 50%,#98478f);box-shadow:0 9px 20px #6a347755}.boxBase:before{content:"";position:absolute;left:39px;top:0;width:18px;height:100%;background:#f9d9a8}.boxLid{position:absolute;z-index:2;left:0;top:12px;width:112px;height:23px;border-radius:5px;background:linear-gradient(90deg,#8c3c8d,#f0b6e2,#8c3c8d);transform-origin:12% 90%;transition:transform .8s cubic-bezier(.2,.8,.2,1)}.boxLid:after{content:"";position:absolute;left:47px;top:-17px;width:18px;height:18px;border:6px solid #f7d5a6;border-radius:50% 50% 0 50%;transform:rotate(35deg)}.gift.revealed .boxLid{transform:translate(-12px,-43px) rotate(-35deg)}.loveMessage{font-size:clamp(24px,7vw,34px);font-weight:bold;letter-spacing:2px;color:#fff0fb;text-shadow:0 0 10px #ff9cda,0 0 28px #d35dbb;opacity:0;transform:translateY(12px) scale(.8);transition:all .7s .35s}.gift.revealed .loveMessage{opacity:1;transform:translateY(0) scale(1);animation:loveGlow 2s ease-in-out infinite alternate}@keyframes loveGlow{to{text-shadow:0 0 16px #fff,0 0 38px #ed78c8}}.musicBtn{margin:10px auto 0;background:#d9b7f022}.hint{font:12px Arial;color:#cbb8df;margin-top:18px}
-.float{position:fixed;z-index:0;bottom:-35px;pointer-events:none;opacity:0;animation:floatUp linear forwards;text-shadow:0 0 12px #f5b6e9}.float.heart{color:#ffb8dc}.float.petal{color:#f7c5dc}@keyframes floatUp{0%{transform:translate3d(0,0,0) rotate(0);opacity:0}12%{opacity:.8}85%{opacity:.65}100%{transform:translate3d(var(--drift),-110vh,0) rotate(300deg);opacity:0}}
-@media(max-height:700px){main{padding-top:20px;padding-bottom:28px}.envelope{margin-top:22px;height:175px}.couple{bottom:3vh;opacity:.55}}
-@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+.env{position:absolute;inset:0;background:#a77ac7;border-radius:8px;overflow:hidden}
+.env:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#704b96 50%),linear-gradient(215deg,transparent 49%,#8b61ac 50%)}
+.flap{position:absolute;top:0;left:0;width:100%;height:58%;background:#c7a5dc;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
+.seal{position:absolute;z-index:4;left:calc(50% - 22px);top:43%;width:44px;height:44px;border-radius:50%;background:#f0d7ff;color:#693c88;display:grid;place-items:center;font-size:22px}
+.envelope.open .flap{transform:rotateX(180deg)}
+.letter{display:none;background:#fff8ff;color:#4a3159;border:1px solid #ead8fa;border-radius:12px;padding:25px 22px;margin:12px auto;line-height:1.7;box-shadow:0 10px 40px #0008;animation:rise .8s ease}
+.envelope.open+.letter{display:block}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+button{border:1px solid #d9b7f0;background:#ffffff12;color:white;padding:12px 22px;border-radius:30px;font-size:15px;cursor:pointer;margin-top:16px;transition:.25s}
+button:hover{background:#ffffff28;transform:translateY(-2px)}
+.gift{display:none;margin:24px auto 4px;color:#f4d9ff;perspective:700px}
+.giftBox{position:relative;width:112px;height:82px;margin:25px auto 18px;transform:translateY(12px) scale(.8);opacity:0;transition:all .7s}
+.gift.revealed .giftBox{transform:translateY(0) scale(1);opacity:1}
+.boxBase{position:absolute;bottom:0;left:8px;width:96px;height:62px;border-radius:5px 5px 9px 9px;background:linear-gradient(100deg,#a64d9d,#e6a4d6 50%,#98478f);box-shadow:0 9px 20px #6a347755}
+.boxBase:before{content:"";position:absolute;left:39px;top:0;width:18px;height:100%;background:#f9d9a8}
+.boxLid{position:absolute;z-index:2;left:0;top:12px;width:112px;height:23px;border-radius:5px;background:linear-gradient(90deg,#8c3c8d,#f0b6e2,#8c3c8d);transform-origin:12% 90%;transition:transform .8s}
+.boxLid:after{content:"";position:absolute;left:47px;top:-17px;width:18px;height:18px;border:6px solid #f7d5a6;border-radius:50% 50% 0 50%;transform:rotate(35deg)}
+.gift.revealed .boxLid{transform:translate(-12px,-43px) rotate(-35deg)}
+.loveMessage{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:clamp(25px,7vw,36px);font-weight:bold;letter-spacing:3px;line-height:1.25;color:#fff0fb;text-shadow:0 0 10px #ff9cda,0 0 28px #d35dbb;opacity:0;transform:translateY(12px) scale(.8);transition:all .7s .35s}
+.loveMessage strong{font-size:1.16em;letter-spacing:4px;background:linear-gradient(90deg,#fff1fb,#f3b5e8,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 9px #e77bd5)}
+.loveMessage i{font-style:normal;font-size:25px;color:#f6c5ec}
+.gift.revealed .loveMessage{opacity:1;transform:translateY(0) scale(1);animation:loveGlow 2s infinite alternate}
+@keyframes loveGlow{to{text-shadow:0 0 16px #fff,0 0 38px #ed78c8}}
+.spotifyWrap{width:min(100%,360px);margin:22px auto 0;opacity:0;transform:translateY(12px);transition:all .7s .8s;pointer-events:none}
+.gift.revealed .spotifyWrap{opacity:1;transform:translateY(0);pointer-events:auto}
+.spotifyLabel{font:12px Arial;letter-spacing:2px;color:#ead3f7;margin-bottom:9px}
+.spotifyWrap iframe{display:block;width:100%;height:152px;border:0;border-radius:13px}
+.hint{font:12px Arial;color:#cbb8df;margin-top:18px}
+.float{position:fixed;z-index:0;bottom:-35px;pointer-events:none;opacity:0;animation:floatUp linear forwards;text-shadow:0 0 12px #f5b6e9}
+@keyframes floatUp{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translate(var(--drift),-110vh) rotate(300deg);opacity:0}}
+@media(max-height:700px){main{padding-top:20px}.envelope{margin-top:22px;height:175px}}
 </style>
 </head>
 <body>
 <div id="sky"></div><div class="moon"></div><div class="horizon"></div><div class="hill"></div>
-<div class="couple" aria-hidden="true"><svg viewBox="0 0 330 185" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="sil" x2="0" y2="1"><stop stop-color="#28203d"/><stop offset="1" stop-color="#090b1b"/></linearGradient></defs><path d="M35 185 Q65 125 125 142 Q160 105 195 142 Q255 120 300 185Z" fill="url(#sil)"/><circle cx="135" cy="65" r="24" fill="#17152d"/><path d="M111 62 Q105 20 143 29 Q165 36 157 67 Q145 46 111 62" fill="#0b0d20"/><circle cx="190" cy="72" r="22" fill="#211a37"/><path d="M169 70 Q166 32 198 37 Q219 44 210 74 Q194 51 169 70" fill="#0b0d20"/><path d="M108 91 Q120 79 145 87 Q164 95 176 127 L208 145 L190 161 L145 137 L112 148 Q91 129 108 91Z" fill="#15152c"/><path d="M172 97 Q192 83 211 98 Q232 113 230 145 L202 155 L176 133 Q158 119 172 97Z" fill="#1b1731"/><path d="M145 111 Q164 92 181 111 Q193 125 207 128" fill="none" stroke="#312344" stroke-width="9" stroke-linecap="round"/><path d="M123 145 Q157 133 185 151" fill="none" stroke="#6f477e" stroke-width="3" opacity=".5"/></svg></div>
-<main><div class="glow"></div><div class="sub">A little message for you</div><h1>Happy New Year ✨</h1>
+<main>
+<div class="glow"></div><div class="sub">A little message for you</div>
+<h1>Happy New Year ✨</h1>
 <div class="envelope" id="env" role="button" tabindex="0" aria-label="Open the letter"><div class="env"></div><div class="flap"></div><div class="seal">♥</div></div>
-<div class="letter" id="letter"><h2>Dear Nouhaila,</h2><p>May this new year bring you beautiful moments, peaceful days, endless smiles, and dreams that slowly become real.</p><p>May you always find light in the little things and reasons to be proud of every step you take.</p><p>Wishing you a year as lovely and special as you are. ✨</p><p>With warm wishes 💜</p><button id="giftBtn">Open your little surprise 🎁</button><div class="gift" id="gift"><div class="giftBox"><div class="boxLid"></div><div class="boxBase"></div></div><div class="loveMessage">I LOVE YOU, NOUHAILA 💜</div></div><button class="musicBtn" id="musicBtn" type="button">♫ Play soft music</button></div>
-<div class="hint">Tap the envelope to open your letter</div></main>
+<div class="letter" id="letter">
+<h2>Dear Nouhaila,</h2>
+<p>May this new year bring you beautiful moments, peaceful days, endless smiles, and dreams that slowly become real.</p>
+<p>May you always find light in the little things and reasons to be proud of every step you take.</p>
+<p>Wishing you a year as lovely and special as you are. ✨</p>
+<p>With warm wishes 💜</p>
+<button id="giftBtn">Open your little surprise 🎁</button>
+<div class="gift" id="gift">
+<div class="giftBox"><div class="boxLid"></div><div class="boxBase"></div></div>
+<div class="loveMessage"><span>I LOVE YOU</span><strong>NOUHAILA</strong><i>♡</i></div>
+<div class="spotifyWrap"><div class="spotifyLabel">OUR SONG ♫</div>
+<iframe title="Chica Buena - Ohl Boga" src="https://open.spotify.com/embed/track/1I84KvSqQ4R1e80AV8qLGw?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+</div></div></div>
+<div class="hint" id="hint">Tap the envelope to open your letter</div>
+</main>
 <script>
-const env=document.getElementById('env');function openLetter(){env.classList.toggle('open');document.querySelector('.hint').textContent=env.classList.contains('open')?'A little surprise is waiting below 💜':'Tap the envelope to open your letter'}env.addEventListener('click',openLetter);env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});const gift=document.getElementById('gift');document.getElementById('giftBtn').addEventListener('click',()=>{gift.style.display='block';requestAnimationFrame(()=>gift.classList.add('revealed'));document.getElementById('giftBtn').textContent='Your surprise is open 💜'});
-let audioCtx=null,musicTimer=null,musicOn=false,noteIndex=0;const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];
-function playNote(freq){if(!audioCtx)return;const osc=audioCtx.createOscillator(),gain=audioCtx.createGain();osc.type='sine';osc.frequency.value=freq;gain.gain.setValueAtTime(.0001,audioCtx.currentTime);gain.gain.exponentialRampToValueAtTime(.035,audioCtx.currentTime+.35);gain.gain.exponentialRampToValueAtTime(.0001,audioCtx.currentTime+2.1);osc.connect(gain);gain.connect(audioCtx.destination);osc.start();osc.stop(audioCtx.currentTime+2.2)}
-document.getElementById('musicBtn').addEventListener('click',async()=>{const btn=document.getElementById('musicBtn');if(!musicOn){const AC=window.AudioContext||window.webkitAudioContext;if(!AC){btn.textContent='Music is not supported here';return}audioCtx=audioCtx||new AC();await audioCtx.resume();musicOn=true;playNote(notes[noteIndex++%notes.length]);musicTimer=setInterval(()=>playNote(notes[noteIndex++%notes.length]),1900);btn.textContent='♫ Pause soft music'}else{musicOn=false;clearInterval(musicTimer);if(audioCtx)await audioCtx.suspend();btn.textContent='♫ Play soft music'}});
-for(let i=0;i<28;i++){let s=document.createElement('span');s.className='float petal';s.textContent=i%2?'✦':'❀';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(8+Math.random()*13)+'s';s.style.animationDelay=(-Math.random()*18)+'s';s.style.fontSize=(8+Math.random()*12)+'px';s.style.setProperty('--drift',(Math.random()*150-75)+'px');document.body.appendChild(s)}
-function sprinkle(){let s=document.createElement('span');s.className='float '+(Math.random()>.45?'heart':'petal');s.textContent=s.classList.contains('heart')?'♥':'✿';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(9+Math.random()*9)+'s';s.style.fontSize=(10+Math.random()*13)+'px';s.style.setProperty('--drift',(Math.random()*160-80)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),19000)}setInterval(sprinkle,850);
-</script></body></html>
+const env=document.getElementById('env'),hint=document.getElementById('hint');
+function openLetter(){env.classList.toggle('open');hint.textContent=env.classList.contains('open')?'A little surprise is waiting below 💜':'Tap the envelope to open your letter'}
+env.addEventListener('click',openLetter);
+env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+const gift=document.getElementById('gift');
+document.getElementById('giftBtn').addEventListener('click',()=>{gift.style.display='block';requestAnimationFrame(()=>gift.classList.add('revealed'));document.getElementById('giftBtn').textContent='Your surprise is open 💜'});
+function sprinkle(){const s=document.createElement('span');s.className='float';s.textContent=Math.random()>.45?'♥':'✿';s.style.color=Math.random()>.45?'#ffb8dc':'#f7c5dc';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(9+Math.random()*9)+'s';s.style.fontSize=(10+Math.random()*13)+'px';s.style.setProperty('--drift',(Math.random()*160-80)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),19000)}
+setInterval(sprinkle,850);for(let i=0;i<20;i++)setTimeout(sprinkle,i*300);
+</script>
+</body></html>
