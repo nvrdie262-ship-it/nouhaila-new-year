@@ -2,84 +2,83 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#08091b">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For Nouhaila ✨</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;min-height:100vh;display:grid;place-items:center;overflow-x:hidden;color:white;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 80%,#51245f,#211638 40%,#0b1028 75%,#050611)}
-#sky{position:fixed;inset:0;pointer-events:none;z-index:-3;background-image:radial-gradient(2px 2px at 12% 18%,white 98%,transparent),radial-gradient(1px 1px at 78% 22%,white 98%,transparent),radial-gradient(2px 2px at 45% 67%,#d9c7ff 98%,transparent),radial-gradient(1px 1px at 88% 79%,white 98%,transparent);background-size:220px 180px;animation:tw 5s infinite alternate}
-@keyframes tw{to{opacity:.4;transform:scale(1.03)}}
-.moon{position:fixed;top:7vh;right:12vw;width:clamp(75px,13vw,145px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fffef2,#f7e7c9 48%,#d8c6f1 76%);box-shadow:0 0 35px #f6e6ff99,0 0 100px #c5a5ff55}
-.horizon{position:fixed;bottom:-5vh;left:-10vw;width:120vw;height:34vh;background:linear-gradient(160deg,#21152f,#100f25);border-radius:50% 50% 0 0}
-.hill{position:fixed;bottom:-15vh;left:-15vw;width:130vw;height:30vh;background:#090b1b;border-radius:50% 50% 0 0;transform:rotate(-4deg)}
-main{position:relative;width:min(92vw,540px);text-align:center;padding:35px 22px 55px;margin:20px 0}
-.glow{position:absolute;inset:5% -10%;background:radial-gradient(ellipse,#a65bdb30,transparent 65%);filter:blur(20px);z-index:-1}
-h1{font-size:clamp(2rem,8vw,3.4rem);font-weight:normal;margin:10px 0 18px;text-shadow:0 0 22px #d89cff}
-.sub{color:#e0d0f3;letter-spacing:2px;font:12px Arial;text-transform:uppercase}
-.envelope{margin:35px auto 15px;width:min(78vw,330px);height:205px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 30px #0009);perspective:700px}
-.env{position:absolute;inset:0;background:#a77ac7;border-radius:8px;overflow:hidden}
-.env:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#704b96 50%),linear-gradient(215deg,transparent 49%,#8b61ac 50%)}
-.flap{position:absolute;top:0;left:0;width:100%;height:58%;background:#c7a5dc;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3}
-.seal{position:absolute;z-index:4;left:calc(50% - 22px);top:43%;width:44px;height:44px;border-radius:50%;background:#f0d7ff;color:#693c88;display:grid;place-items:center;font-size:22px}
-.envelope.open .flap{transform:rotateX(180deg)}
-.letter{display:none;background:#fff8ff;color:#4a3159;border:1px solid #ead8fa;border-radius:12px;padding:25px 22px;margin:12px auto;line-height:1.7;box-shadow:0 10px 40px #0008;animation:rise .8s ease}
-.envelope.open+.letter{display:block}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-button{border:1px solid #d9b7f0;background:#ffffff12;color:white;padding:12px 22px;border-radius:30px;font-size:15px;cursor:pointer;margin-top:16px;transition:.25s}
-button:hover{background:#ffffff28;transform:translateY(-2px)}
-.gift{display:none;margin:24px auto 4px;color:#f4d9ff;perspective:700px}
-.giftBox{position:relative;width:112px;height:82px;margin:25px auto 18px;transform:translateY(12px) scale(.8);opacity:0;transition:all .7s}
-.gift.revealed .giftBox{transform:translateY(0) scale(1);opacity:1}
-.boxBase{position:absolute;bottom:0;left:8px;width:96px;height:62px;border-radius:5px 5px 9px 9px;background:linear-gradient(100deg,#a64d9d,#e6a4d6 50%,#98478f);box-shadow:0 9px 20px #6a347755}
-.boxBase:before{content:"";position:absolute;left:39px;top:0;width:18px;height:100%;background:#f9d9a8}
-.boxLid{position:absolute;z-index:2;left:0;top:12px;width:112px;height:23px;border-radius:5px;background:linear-gradient(90deg,#8c3c8d,#f0b6e2,#8c3c8d);transform-origin:12% 90%;transition:transform .8s}
-.boxLid:after{content:"";position:absolute;left:47px;top:-17px;width:18px;height:18px;border:6px solid #f7d5a6;border-radius:50% 50% 0 50%;transform:rotate(35deg)}
-.gift.revealed .boxLid{transform:translate(-12px,-43px) rotate(-35deg)}
-.loveMessage{display:flex;flex-direction:column;align-items:center;gap:5px;font-size:clamp(25px,7vw,36px);font-weight:bold;letter-spacing:3px;line-height:1.25;color:#fff0fb;text-shadow:0 0 10px #ff9cda,0 0 28px #d35dbb;opacity:0;transform:translateY(12px) scale(.8);transition:all .7s .35s}
-.loveMessage strong{font-size:1.16em;letter-spacing:4px;background:linear-gradient(90deg,#fff1fb,#f3b5e8,#fff);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 0 9px #e77bd5)}
-.loveMessage i{font-style:normal;font-size:25px;color:#f6c5ec}
-.gift.revealed .loveMessage{opacity:1;transform:translateY(0) scale(1);animation:loveGlow 2s infinite alternate}
-@keyframes loveGlow{to{text-shadow:0 0 16px #fff,0 0 38px #ed78c8}}
-.spotifyWrap{width:min(100%,360px);margin:22px auto 0;opacity:0;transform:translateY(12px);transition:all .7s .8s;pointer-events:none}
-.gift.revealed .spotifyWrap{opacity:1;transform:translateY(0);pointer-events:auto}
-.spotifyLabel{font:12px Arial;letter-spacing:2px;color:#ead3f7;margin-bottom:9px}
-.spotifyWrap iframe{display:block;width:100%;height:152px;border:0;border-radius:13px}
-.hint{font:12px Arial;color:#cbb8df;margin-top:18px}
-.float{position:fixed;z-index:0;bottom:-35px;pointer-events:none;opacity:0;animation:floatUp linear forwards;text-shadow:0 0 12px #f5b6e9}
-@keyframes floatUp{0%{transform:translateY(0);opacity:0}15%{opacity:.8}100%{transform:translate(var(--drift),-110vh) rotate(300deg);opacity:0}}
-@media(max-height:700px){main{padding-top:20px}.envelope{margin-top:22px;height:175px}}
+body{margin:0;min-height:100vh;overflow-x:hidden;font-family:Georgia,serif;color:#fff;background:radial-gradient(ellipse at 50% 20%,#26376d 0%,#111735 48%,#070b1b 100%);text-align:center}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.8;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.2;transform:scale(.5)}}
+.moon{position:fixed;top:9%;right:12%;width:75px;height:75px;border-radius:50%;background:#fff4cf;box-shadow:0 0 35px #fff0b0;opacity:.9}
+.hill{position:fixed;bottom:-100px;width:120%;height:210px;left:-10%;border-radius:50% 50% 0 0;background:#101b35}
+.hill.two{bottom:-145px;left:25%;background:#182344}
+main{position:relative;z-index:2;max-width:650px;margin:auto;padding:55px 20px 70px}
+h1{font-size:clamp(32px,8vw,54px);margin:10px 0;color:#ffe9b4;text-shadow:0 0 18px #ffb9d7}
+.subtitle{font-size:18px;color:#e8e8ff}
+.envelope{margin:48px auto 24px;width:190px;height:125px;position:relative;background:#f5c7d8;border-radius:5px;cursor:pointer;box-shadow:0 10px 35px #0007}
+.envelope:before{content:"";position:absolute;inset:0;background:#eaa9c3;clip-path:polygon(0 0,50% 58%,100% 0)}
+.envelope:after{content:"";position:absolute;inset:0;background:#ffd8e5;clip-path:polygon(0 100%,50% 45%,100% 100%)}
+.envelope span{position:absolute;z-index:2;top:43%;left:0;right:0;color:#8d4166;font-size:15px}
+.letter{display:none;background:#fff8f0;color:#65465a;padding:25px 22px;border-radius:12px;line-height:1.8;box-shadow:0 10px 35px #0005;margin:20px auto;max-width:480px}
+.letter.show{display:block;animation:appear .7s ease}
+@keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+button{border:0;border-radius:30px;padding:13px 24px;margin:9px;background:linear-gradient(135deg,#ff9fbe,#ffd5a4);color:#49283c;font-weight:bold;font-size:15px;cursor:pointer;box-shadow:0 5px 18px #0004}
+button:disabled{opacity:.6;cursor:wait}
+.gift{font-size:58px;cursor:pointer;margin:18px auto;transition:transform .3s}
+.gift:hover{transform:scale(1.12)}
+.reveal{display:none;color:#ffe5ef;font-size:clamp(27px,7vw,43px);font-weight:bold;text-shadow:0 0 18px #ff70ae;margin:15px 0}
+.reveal.show{display:block;animation:appear .8s ease}
+.music{margin:30px auto 0;padding:20px;background:#ffffff12;border:1px solid #ffffff2a;border-radius:18px;max-width:460px}
+.music h2{color:#ffe9b4;margin-top:0}
+.music p{color:#e3e4ff}
+#player{width:100%;max-width:360px;height:203px;border:0;border-radius:12px}
+#musicStatus{font-size:13px;color:#ddd;margin-top:8px}
+.heart{position:fixed;bottom:-30px;color:#ff9ec4;animation:float 7s linear forwards;pointer-events:none;z-index:4}
+@keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
+footer{color:#bfc4e7;font-size:13px;margin-top:35px}
 </style>
 </head>
 <body>
-<div id="sky"></div><div class="moon"></div><div class="horizon"></div><div class="hill"></div>
+<div id="sky"></div><div class="moon"></div><div class="hill"></div><div class="hill two"></div>
 <main>
-<div class="glow"></div><div class="sub">A little message for you</div>
-<h1>Happy New Year ✨</h1>
-<div class="envelope" id="env" role="button" tabindex="0" aria-label="Open the letter"><div class="env"></div><div class="flap"></div><div class="seal">♥</div></div>
+<h1>Happy New Year, Nouhaila ✨</h1>
+<p class="subtitle">A little surprise made just for you 💗</p>
+<div class="envelope" id="envelope" role="button" tabindex="0"><span>Open my letter 💌</span></div>
 <div class="letter" id="letter">
-<h2>Dear Nouhaila,</h2>
-<p>May this new year bring you beautiful moments, peaceful days, endless smiles, and dreams that slowly become real.</p>
-<p>May you always find light in the little things and reasons to be proud of every step you take.</p>
-<p>Wishing you a year as lovely and special as you are. ✨</p>
-<p>With warm wishes 💜</p>
-<button id="giftBtn">Open your little surprise 🎁</button>
-<div class="gift" id="gift">
-<div class="giftBox"><div class="boxLid"></div><div class="boxBase"></div></div>
-<div class="loveMessage"><span>I LOVE YOU</span><strong>NOUHAILA</strong><i>♡</i></div>
-<div class="spotifyWrap"><div class="spotifyLabel">OUR SONG ON YOUTUBE ♫</div>
-<iframe title="BOGA - Chica Buena (Official Video)" src="https://www.youtube-nocookie.com/embed/LdyZsZCiWt4?rel=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
-</div></div></div>
-<div class="hint" id="hint">Tap the envelope to open your letter</div>
+<p>Dear Nouhaila,</p>
+<p>May this new year bring you happiness, beautiful moments, and everything your heart wishes for. You deserve all the lovely things in life.</p>
+<p>Thank you for being someone special. I hope your year is as wonderful as you are. 💖</p>
+<p>With love ✨</p>
+</div>
+<button id="letterBtn">Open the letter</button>
+<div class="gift" id="gift" title="Open your gift">🎁</div>
+<p style="color:#f4ddea">Tap the gift for a surprise</p>
+<div class="reveal" id="reveal">I LOVE YOU NOUHAILA ❤️</div>
+<section class="music">
+<h2>Our song 🎶</h2>
+<p>Chica Buena — Ohl Boga</p>
+<iframe id="player" src="https://www.youtube-nocookie.com/embed/LdyZsZCiWt4?enablejsapi=1&playsinline=1&rel=0" title="Chica Buena - Ohl Boga" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+<div><button id="playBtn" disabled>Loading music…</button></div>
+<div id="musicStatus">Press play when the video is ready.</div>
+</section>
+<footer>Made with love for Nouhaila ✨</footer>
 </main>
 <script>
-const env=document.getElementById('env'),hint=document.getElementById('hint');
-function openLetter(){env.classList.toggle('open');hint.textContent=env.classList.contains('open')?'A little surprise is waiting below 💜':'Tap the envelope to open your letter'}
-env.addEventListener('click',openLetter);
-env.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
-const gift=document.getElementById('gift');
-document.getElementById('giftBtn').addEventListener('click',()=>{gift.style.display='block';requestAnimationFrame(()=>gift.classList.add('revealed'));document.getElementById('giftBtn').textContent='Your surprise is open 💜'});
-function sprinkle(){const s=document.createElement('span');s.className='float';s.textContent=Math.random()>.45?'♥':'✿';s.style.color=Math.random()>.45?'#ffb8dc':'#f7c5dc';s.style.left=Math.random()*100+'vw';s.style.animationDuration=(9+Math.random()*9)+'s';s.style.fontSize=(10+Math.random()*13)+'px';s.style.setProperty('--drift',(Math.random()*160-80)+'px');document.body.appendChild(s);setTimeout(()=>s.remove(),19000)}
-setInterval(sprinkle,850);for(let i=0;i<20;i++)setTimeout(sprinkle,i*300);
+const sky=document.getElementById('sky');
+for(let i=0;i<95;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';sky.appendChild(s)}
+function openLetter(){document.getElementById('letter').classList.add('show');document.getElementById('envelope').style.display='none';document.getElementById('letterBtn').style.display='none'}
+document.getElementById('envelope').addEventListener('click',openLetter);
+document.getElementById('envelope').addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openLetter()}});
+document.getElementById('letterBtn').addEventListener('click',openLetter);
+document.getElementById('gift').addEventListener('click',()=>{document.getElementById('reveal').classList.add('show');document.getElementById('gift').textContent='💝';for(let i=0;i<18;i++){setTimeout(()=>{const h=document.createElement('div');h.className='heart';h.textContent='❤';h.style.left=Math.random()*100+'%';h.style.fontSize=(15+Math.random()*22)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),7000)},i*100)}});
+let player=null,ready=false,playing=false;
+const playBtn=document.getElementById('playBtn'),status=document.getElementById('musicStatus');
+function loadYouTubeAPI(){if(window.YT&&window.YT.Player){createPlayer();return}const tag=document.createElement('script');tag.src='https://www.youtube.com/iframe_api';document.head.appendChild(tag)}
+window.onYouTubeIframeAPIReady=function(){createPlayer()};
+function createPlayer(){if(player)return;player=new YT.Player('player',{events:{onReady:()=>{ready=true;playBtn.disabled=false;playBtn.textContent='▶ Play music';status.textContent='Music is ready.'},onStateChange:e=>{if(e.data===YT.PlayerState.PLAYING){playing=true;playBtn.textContent='Ⅱ Pause music'}else if(e.data===YT.PlayerState.PAUSED||e.data===YT.PlayerState.ENDED){playing=false;playBtn.textContent='▶ Play music'}}}})}
+playBtn.addEventListener('click',()=>{if(!ready||!player)return;if(playing){player.pauseVideo();status.textContent='Music paused.'}else{player.playVideo();status.textContent='Enjoy the song 💗'}});
+loadYouTubeAPI();
 </script>
-</body></html>
+</body>
+</html>
