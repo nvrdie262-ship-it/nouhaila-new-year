@@ -16,21 +16,29 @@ body{margin:0;min-height:100vh;overflow-x:hidden;font-family:Georgia,serif;color
 main{position:relative;z-index:1;min-height:100vh;padding:12vh 18px 70px;display:flex;flex-direction:column;align-items:center}
 h1{font-size:clamp(2rem,7vw,3.6rem);margin:12px 0;color:#ffe6a8;text-shadow:0 0 20px #f6c76b}
 .subtitle{font-size:1.1rem;color:#e0e5ff}
-.envelope{margin:35px auto 15px;width:170px;height:110px;position:relative;background:#e9b96d;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);cursor:pointer;filter:drop-shadow(0 8px 18px #0008)}
-.envelope:before{content:"";position:absolute;inset:0;background:#ffd995;clip-path:polygon(0 0,50% 58%,100% 0)}
-.envelope:after{content:"";position:absolute;inset:0;background:#d99c4c;clip-path:polygon(0 100%,50% 48%,100% 100%)}
+
+/* Envelope redesign: pearl pink with gold trim */
+.envelope{margin:35px auto 15px;width:190px;height:125px;position:relative;cursor:pointer;filter:drop-shadow(0 12px 20px #0009);border:2px solid #f5d99d;border-radius:13px;overflow:hidden;background:linear-gradient(145deg,#ffeaf2,#f5b7d0 55%,#e99abb);box-shadow:inset 0 0 20px #fff8}
+.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49.3%,#d986ad 50%),linear-gradient(215deg,transparent 49.3%,#e8a2c0 50%);z-index:1}
+.envelope:after{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#f8c7da 50%);clip-path:polygon(0 100%,50% 45%,100% 100%);z-index:2}
+.envelope .flap{position:absolute;top:0;left:0;width:100%;height:62%;background:linear-gradient(135deg,#fff1f6,#eaa5c4);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s;z-index:3;filter:drop-shadow(0 3px 3px #9c547555)}
+.envelope.open .flap{transform:rotateX(180deg)}
+.envelope .seal{position:absolute;z-index:4;left:calc(50% - 20px);top:43%;width:40px;height:40px;border:2px solid #f8dfaa;border-radius:50%;background:radial-gradient(circle,#fff0f7,#e99abd);color:#a13f70;display:grid;place-items:center;font-size:22px;box-shadow:0 3px 12px #8d426455}
 .note{direction:rtl;text-align:center;display:none;max-width:570px;padding:25px 22px;margin:10px auto;background:#fff8e8;color:#49351f;border-radius:12px;box-shadow:0 12px 35px #0008;line-height:1.8;font-size:1.08rem}
 .note.show{display:block;animation:appear .8s ease}
 @keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
 button{border:0;border-radius:30px;padding:12px 22px;margin:9px;background:#f5cb83;color:#281c18;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 5px 18px #0005}
 button:active{transform:scale(.97)}
+button:disabled{opacity:.5;cursor:wait}
 .gift{font-size:62px;cursor:pointer;margin:20px;filter:drop-shadow(0 0 15px #ffb7d4)}
 .love{display:none;font-size:clamp(2rem,8vw,4rem);font-weight:bold;color:#ffb7d4;text-shadow:0 0 22px #ff4f9a;margin:20px 0}
 .love.show{display:block;animation:appear 1s ease}
 .music{margin:22px auto;padding:18px;max-width:420px;width:100%;border:1px solid #ffffff35;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px)}
 .music p{margin:5px 0 12px;color:#e8eaff}
 footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
-.heart{position:fixed;bottom:-30px;color:#ff9ac5;animation:float 7s linear forwards;pointer-events:none}\n.burst-heart{position:fixed;z-index:5;color:#ff8fbd;pointer-events:none;text-shadow:0 0 12px #ff4f9a;animation:heartBurst 1.1s ease-out forwards}\n@keyframes heartBurst{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.25)}}
+.heart{position:fixed;bottom:-30px;color:#ff9ac5;animation:float 7s linear forwards;pointer-events:none}
+.burst-heart{position:fixed;z-index:5;color:#ff8fbd;pointer-events:none;text-shadow:0 0 12px #ff4f9a;animation:heartBurst 1.1s ease-out forwards}
+@keyframes heartBurst{0%{opacity:0;transform:translate(-50%,-50%) scale(.2)}15%{opacity:1}100%{opacity:0;transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.25)}}
 @keyframes float{to{transform:translateY(-110vh) rotate(25deg);opacity:0}}
 </style>
 </head>
@@ -39,7 +47,7 @@ footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
 <main>
 <h1>لنُهيلة ✨</h1>
 <p class="subtitle">مفاجأة صغيرة بمناسبة العام الجديد ✨</p>
-<div class="envelope" id="envelope" role="button" aria-label="Open the letter"></div>
+<div class="envelope" id="envelope" role="button" aria-label="Open the letter" tabindex="0"><div class="flap"></div><div class="seal">♥</div></div>
 <p>كليكي على الظرف باش تحلّي الرسالة 💌</p>
 <section class="note" id="note">
 <p>نُهيلة العزيزة،</p>
@@ -47,7 +55,7 @@ footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
 <p>وكنتمنى كل نهار يجيب ليك سبب جديد باش تفرحي وتبتاسمي. ✨</p>
 <p>بكل محبة ❤️</p>
 </section>
-<div class="gift" id="gift" role="button" aria-label="Open the gift">🎁</div>
+<div class="gift" id="gift" role="button" aria-label="Open the gift" tabindex="0">🎁</div>
 <p>كليكي على الهدية باش تكتاشفي مفاجأة أخرى 🎁</p>
 <div class="love" id="love">I LOVE YOU NOUHAILA ❤️</div>
 <div class="music">
@@ -67,38 +75,35 @@ for(let i=0;i<100;i++){
  s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';
  s.style.animationDelay=Math.random()*3+'s';sky.appendChild(s);
 }
-document.getElementById('envelope').addEventListener('click',()=>{
- document.getElementById('note').classList.toggle('show');
-});
-document.getElementById('gift').addEventListener('click',()=>{
+const envelope=document.getElementById('envelope');
+function openEnvelope(){envelope.classList.toggle('open');document.getElementById('note').classList.toggle('show');}
+envelope.addEventListener('click',openEnvelope);
+envelope.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openEnvelope();}});
+function openGift(){
  document.getElementById('love').classList.toggle('show');
- // A little heart-burst when the gift opens
  const gift=document.getElementById('gift');
  const rect=gift.getBoundingClientRect();
- const cx=rect.left+rect.width/2, cy=rect.top+rect.height/2;
+ const cx=rect.left+rect.width/2,cy=rect.top+rect.height/2;
  for(let i=0;i<28;i++){
-  const h=document.createElement('span');
-  h.className='burst-heart';h.textContent='♥';
+  const h=document.createElement('span');h.className='burst-heart';h.textContent='♥';
   h.style.left=cx+'px';h.style.top=cy+'px';
   h.style.setProperty('--dx',(Math.cos(i/28*Math.PI*2)*(65+Math.random()*95))+'px');
   h.style.setProperty('--dy',(Math.sin(i/28*Math.PI*2)*(65+Math.random()*95))+'px');
-  h.style.fontSize=(14+Math.random()*18)+'px';
-  document.body.appendChild(h);
+  h.style.fontSize=(14+Math.random()*18)+'px';document.body.appendChild(h);
   setTimeout(()=>h.remove(),1100);
  }
-});
+}
+const gift=document.getElementById('gift');
+gift.addEventListener('click',openGift);
+gift.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();openGift();}});
 function heart(){
  const h=document.createElement('span');h.className='heart';h.textContent='♥';
  h.style.left=Math.random()*100+'%';h.style.fontSize=(14+Math.random()*22)+'px';
  document.body.appendChild(h);setTimeout(()=>h.remove(),7000);
 }
 setInterval(heart,900);
-
-// YouTube player: playback starts only after the visitor presses Play.
 let player=null,ready=false;
-const playBtn=document.getElementById('playBtn');
-const pauseBtn=document.getElementById('pauseBtn');
-const status=document.getElementById('musicStatus');
+const playBtn=document.getElementById('playBtn'),pauseBtn=document.getElementById('pauseBtn'),status=document.getElementById('musicStatus');
 function onYouTubeIframeAPIReady(){
  player=new YT.Player('player',{
   height:'0',width:'0',videoId:'LdyZsZCiWt4',
