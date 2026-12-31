@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ary">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>For Nouhaila ✨</title>
+<title>لنُهيلة ✨</title>
 <style>
 *{box-sizing:border-box}
 :root{color-scheme:dark}
@@ -19,7 +19,7 @@ h1{font-size:clamp(2rem,7vw,3.6rem);margin:12px 0;color:#ffe6a8;text-shadow:0 0 
 .envelope{margin:35px auto 15px;width:170px;height:110px;position:relative;background:#e9b96d;clip-path:polygon(0 0,100% 0,100% 100%,0 100%);cursor:pointer;filter:drop-shadow(0 8px 18px #0008)}
 .envelope:before{content:"";position:absolute;inset:0;background:#ffd995;clip-path:polygon(0 0,50% 58%,100% 0)}
 .envelope:after{content:"";position:absolute;inset:0;background:#d99c4c;clip-path:polygon(0 100%,50% 48%,100% 100%)}
-.note{display:none;max-width:570px;padding:25px 22px;margin:10px auto;background:#fff8e8;color:#49351f;border-radius:12px;box-shadow:0 12px 35px #0008;line-height:1.8;font-size:1.08rem}
+.note{direction:rtl;text-align:center;display:none;max-width:570px;padding:25px 22px;margin:10px auto;background:#fff8e8;color:#49351f;border-radius:12px;box-shadow:0 12px 35px #0008;line-height:1.8;font-size:1.08rem}
 .note.show{display:block;animation:appear .8s ease}
 @keyframes appear{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
 button{border:0;border-radius:30px;padding:12px 22px;margin:9px;background:#f5cb83;color:#281c18;font-weight:bold;font-size:1rem;cursor:pointer;box-shadow:0 5px 18px #0005}
@@ -37,28 +37,28 @@ footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
 <body>
 <div id="sky"></div><div class="moon"></div><div class="hills"></div>
 <main>
-<h1>For Nouhaila ✨</h1>
-<p class="subtitle">A little surprise for the new year</p>
+<h1>لنُهيلة ✨</h1>
+<p class="subtitle">مفاجأة صغيرة بمناسبة العام الجديد ✨</p>
 <div class="envelope" id="envelope" role="button" aria-label="Open the letter"></div>
-<p>Tap the envelope to open your letter 💌</p>
+<p>كليكي على الظرف باش تحلّي الرسالة 💌</p>
 <section class="note" id="note">
-<p>Dear Nouhaila,</p>
-<p>I hope this new year brings you happiness, beautiful moments, and everything your heart wishes for. You deserve all the good things in life.</p>
-<p>May every day bring you a reason to smile. ✨</p>
-<p>With love ❤️</p>
+<p>نُهيلة العزيزة،</p>
+<p>كنتمنى ليك هاد العام الجديد يكون عامر بالفرحة واللحظات الزوينة، وتحققي فيه كل ما كيتمنّاه قلبك. راك كتستاهلي غير كل ما هو زوين.</p>
+<p>وكنتمنى كل نهار يجيب ليك سبب جديد باش تفرحي وتبتاسمي. ✨</p>
+<p>بكل محبة ❤️</p>
 </section>
 <div class="gift" id="gift" role="button" aria-label="Open the gift">🎁</div>
-<p>Tap the gift for one more surprise</p>
+<p>كليكي على الهدية باش تكتاشفي مفاجأة أخرى 🎁</p>
 <div class="love" id="love">I LOVE YOU NOUHAILA ❤️</div>
 <div class="music">
-<h2>🎵 A song for you</h2>
+<h2>🎵 هاد الأغنية ليك</h2>
 <p>Chica Buena — Ohl Boga</p>
 <div id="player"></div>
-<button id="playBtn" disabled>Loading music…</button>
-<button id="pauseBtn" disabled>Pause</button>
-<p id="musicStatus" aria-live="polite">The music is readying…</p>
+<button id="playBtn" disabled>كنوجدو الموسيقى…</button>
+<button id="pauseBtn" disabled>حبس</button>
+<p id="musicStatus" aria-live="polite">كنوجدو الموسيقى…</p>
 </div>
-<footer>Made with care ✨</footer>
+<footer>تصاوب هاد الموقع بكل محبة ✨</footer>
 </main>
 <script>
 const sky=document.getElementById('sky');
@@ -104,13 +104,13 @@ function onYouTubeIframeAPIReady(){
   height:'0',width:'0',videoId:'LdyZsZCiWt4',
   playerVars:{playsinline:1,rel:0},
   events:{
-   onReady:()=>{ready=true;playBtn.disabled=false;pauseBtn.disabled=false;playBtn.textContent='▶ Play';status.textContent='Press Play to listen.';},
+   onReady:()=>{ready=true;playBtn.disabled=false;pauseBtn.disabled=false;playBtn.textContent='▶ شغّل';status.textContent='ضغط على شغّل باش تسمع الأغنية.';},
    onStateChange:e=>{
-    if(e.data===YT.PlayerState.PLAYING){playBtn.textContent='▶ Playing';status.textContent='Now playing: Chica Buena';}
-    if(e.data===YT.PlayerState.PAUSED){playBtn.textContent='▶ Play';status.textContent='Music paused.';}
-    if(e.data===YT.PlayerState.ENDED){playBtn.textContent='▶ Play';status.textContent='Song finished.';}
+    if(e.data===YT.PlayerState.PLAYING){playBtn.textContent='▶ خدامة';status.textContent='دابا كتسمع: Chica Buena';}
+    if(e.data===YT.PlayerState.PAUSED){playBtn.textContent='▶ شغّل';status.textContent='حبسنا الموسيقى.';}
+    if(e.data===YT.PlayerState.ENDED){playBtn.textContent='▶ شغّل';status.textContent='سالات الأغنية.';}
    },
-   onError:()=>{status.textContent='This video cannot be played right now. Try opening it on YouTube.';}
+   onError:()=>{status.textContent='ما قدرناش نشغلو هاد الفيديو دابا. جرّب تحلو فـ YouTube.';}
   }
  });
 }
