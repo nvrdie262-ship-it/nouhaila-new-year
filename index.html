@@ -33,7 +33,7 @@ button:disabled{opacity:.5;cursor:wait}
 .gift{font-size:62px;cursor:pointer;margin:20px;filter:drop-shadow(0 0 15px #ffb7d4)}
 .love{display:none;font-size:clamp(2rem,8vw,4rem);font-weight:bold;color:#ffb7d4;text-shadow:0 0 22px #ff4f9a;margin:20px 0}
 .love.show{display:block;animation:appear 1s ease}
-.music{margin:22px auto;padding:18px;max-width:420px;width:100%;border:1px solid #ffffff35;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px)}
+.music{margin:22px auto;padding:18px;max-width:420px;width:100%;border:1px solid #ffffff35;border-radius:18px;background:#ffffff10;backdrop-filter:blur(8px)}\n.playerFrame{width:100%;max-width:320px;margin:12px auto;border-radius:12px;overflow:hidden;background:#000;aspect-ratio:16/9}\n#player{width:100%;height:100%}
 .music p{margin:5px 0 12px;color:#e8eaff}
 footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
 .heart{position:fixed;bottom:-30px;color:#ff9ac5;animation:float 7s linear forwards;pointer-events:none}
@@ -61,7 +61,7 @@ footer{margin-top:35px;color:#b9c3e9;font-size:.9rem}
 <div class="music">
 <h2>🎵 هاد الأغنية ليك</h2>
 <p>Chica Buena — Ohl Boga</p>
-<div id="player"></div>
+<div class="playerFrame"><div id="player"></div></div>
 <button id="playBtn" disabled>كنوجدو الموسيقى…</button>
 <button id="pauseBtn" disabled>حبس</button>
 <p id="musicStatus" aria-live="polite">كنوجدو الموسيقى…</p>
@@ -106,7 +106,7 @@ let player=null,ready=false;
 const playBtn=document.getElementById('playBtn'),pauseBtn=document.getElementById('pauseBtn'),status=document.getElementById('musicStatus');
 function onYouTubeIframeAPIReady(){
  player=new YT.Player('player',{
-  height:'0',width:'0',videoId:'LdyZsZCiWt4',
+  height:'180',width:'320',videoId:'LdyZsZCiWt4',
   playerVars:{playsinline:1,rel:0},
   events:{
    onReady:()=>{ready=true;playBtn.disabled=false;pauseBtn.disabled=false;playBtn.textContent='▶ شغّل';status.textContent='ضغط على شغّل باش تسمع الأغنية.';},
